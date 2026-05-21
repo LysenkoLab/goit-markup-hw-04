@@ -1,0 +1,17 @@
+.footer {
+    background-color: #2e2f42;
+}
+
+.footer .logo {
+    color: #f4f4fd;
+}
+
+.footer-wrapper .text {
+    margin-top: 16px;
+    max-width: 264px;
+}
+
+.footer {
+    padding:100px 0;
+}
+
