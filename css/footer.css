@@ -15,3 +15,29 @@
     padding:100px 0;
 }
 
+.footer-wrapper {
+    margin-right: 120px;
+}
+
+
+.socials {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    color:#f4f4fd
+}
+
+
+.socials .socials-list {
+    display: flex;
+    gap: 16px;
+}
+
+.footer .container {
+    display: flex;
+}
+
+.footer .list-item:hover, .footer .list-item:focus {
+ background-color: #31D0AA;
+}
+

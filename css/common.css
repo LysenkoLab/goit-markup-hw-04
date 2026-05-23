@@ -104,3 +104,21 @@ body {
     clip-path: inset(100%);
     margin: -1px;
 }
+
+.socials-list .list-item {
+    display: block;
+    max-width: 40px;
+    max-height: 40px;
+    padding: 8px;
+    border-radius: 20px;
+    background-color: #4D5AE5;
+    align-items: center;
+    justify-content: center;
+    transition-duration: 250ms;
+    transition-property: background-color;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+svg {
+    fill: none;
+}

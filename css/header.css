@@ -66,3 +66,12 @@
     margin-right: 76px;
 }
 
+.nav-link:active::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    border-radius:2px;
+    background-color: #404BBF;
+    margin-top: 24px;
+}
