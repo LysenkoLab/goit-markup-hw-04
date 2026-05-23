@@ -16,9 +16,11 @@
 .icon-wrapper {
     display: flex;
     justify-content: center;
+    align-items: center;
     margin-bottom: 8px;
-    padding: 24px 100px;
+    height: 124px;
     border: 1px solid #8E8F99;
     border-radius: 4px;
     background-color: #F4F4FD;
 }
+    
