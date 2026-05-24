@@ -105,7 +105,7 @@ body {
     margin: -1px;
 }
 
-.socials-list .list-item {
+/*.socials-list .list-item {
     display: flex;
     width: 40px;
     height: 40px;
@@ -118,4 +118,19 @@ body {
     transition-property: background-color;
     transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     fill:#f4f4fd;
+} */
+
+.socials-list .socials-link {
+    display: flex;
+    width: 40px;
+    height: 40px;
+   /* padding: 8px; */
+    border-radius: 20px;
+    background-color: #4D5AE5;
+    align-items: center;
+    justify-content: center;
+    transition-duration: 250ms;
+    transition-property: background-color;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    fill: #f4f4fd;
 }

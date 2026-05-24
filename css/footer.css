@@ -24,8 +24,6 @@
     display: flex;
     flex-direction: column;
     gap: 16px;
-    color:#ffffff
-    font-wieght: 500;
 }
 
 
@@ -38,7 +36,11 @@
     display: flex;
 }
 
-.footer .list-item:hover, .footer .list-item:focus {
+.footer .socials-link:hover, .footer .socials-link:focus {
  background-color: #31D0AA;
 }
 
+.socials .text {
+    color:#ffffff;
+    font-weight: 500;
+}
