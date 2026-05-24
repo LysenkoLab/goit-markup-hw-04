@@ -93,3 +93,7 @@
     position: absolute;
     bottom: 0;
 }
+
+.active {
+    color: #404bbf;
+}
